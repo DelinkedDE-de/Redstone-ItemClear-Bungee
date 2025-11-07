@@ -1,0 +1,24 @@
+# Redstone ItemClear BungeeCord Configuration
+
+webpanel:
+  enabled: true
+  api-url: "https://delinkedde.de/api/minecraft"
+  api-key: ""  # Auto-generated on first registration
+
+# Server Discovery Settings
+server-discovery:
+  # How often to check for new backend servers (in seconds)
+  check-interval: 60
+
+  # Heartbeat timeout (if no heartbeat for X seconds, consider server offline)
+  heartbeat-timeout: 120
+
+# Welche Backend-Server sollen überwacht werden?
+# Leer = alle Server
+# Liste = nur diese Server
+monitored-servers: []
+# Beispiel:
+# monitored-servers:
+#   - lobby
+#   - skyblock
+#   - creative

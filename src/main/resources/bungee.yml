@@ -1,0 +1,5 @@
+name: Redstone-ItemClear-Bungee
+version: '${version}'
+main: de.delinkedde.redstoneItemClearBungee.RedstoneItemClearBungee
+author: delinked.de
+description: BungeeCord Plugin für Multi-Server WebPanel Support
